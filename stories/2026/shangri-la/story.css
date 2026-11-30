@@ -6,6 +6,7 @@
   --green: #284e42;
   --line: #d6d8cd;
   --photo-bg: #e8e9df;
+  --story-width: 960px;
   --serif: "Noto Serif SC", "Songti SC", SimSun, serif;
   font: 17px/1.8 "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   color: var(--ink);
@@ -23,7 +24,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px 18px;
-  padding: 10px max(16px, calc((100% - 1120px) / 2));
+  padding: 10px max(16px, calc((100% - var(--story-width)) / 2));
   border-bottom: 1px solid var(--line);
   font-size: .82rem;
 }
@@ -45,8 +46,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
   cursor: pointer;
 }
 
-.story {
-  width: min(1120px, calc(100% - 48px));
+.story, .story-footer {
+  width: min(var(--story-width), calc(100% - 48px));
   margin-inline: auto;
 }
 .story-title {
@@ -73,8 +74,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
   font-size: .9rem;
 }
 
-.story-section { margin-top: clamp(58px, 8vw, 108px); }
-.story-intro { margin-top: clamp(28px, 5vw, 56px); }
+.story-section { margin-block-start: clamp(48px, 6vw, 76px); }
+.story-intro { margin-block-start: clamp(24px, 3vw, 40px); }
+.story-section > * { margin: 0; }
+.story-section > p + p { margin-block-start: clamp(12px, 1.2vw, 17px); }
+.story-section > h2 + * { margin-block-start: clamp(20px, 2vw, 28px); }
+.story-section > * + h3 { margin-block-start: clamp(36px, 4vw, 54px); }
+.story-section > h3 + * { margin-block-start: clamp(12px, 1.25vw, 18px); }
+.story-section > p + .photo-sequence { margin-block-start: clamp(16px, 2vw, 24px); }
+.story-section > .photo-sequence + p { margin-block-start: clamp(22px, 2.5vw, 32px); }
+.story-section > .photo-sequence + .photo-caption { margin-block-start: clamp(10px, 1.25vw, 18px); }
+.story-section > .photo-sequence + .scene-start { margin-block-start: clamp(30px, 3.5vw, 46px); }
 .story-section h2, .story-section h3 {
   scroll-margin-top: 24px;
   color: var(--green);
@@ -82,41 +92,30 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
   line-height: 1.35;
 }
 .story-section h2 {
-  margin: 0 0 clamp(24px, 4vw, 42px);
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
   font-size: clamp(1.7rem, 4vw, 2.8rem);
 }
 .story-section h3 {
-  width: min(100%, 700px);
-  margin: clamp(42px, 6vw, 72px) auto 14px;
   font-size: clamp(1.3rem, 2.5vw, 1.9rem);
 }
 .story-section p {
-  width: min(100%, 700px);
-  margin: 18px auto;
+  text-align: left;
   font-size: clamp(1rem, 1.6vw, 1.13rem);
-  line-height: 1.95;
+  line-height: 1.85;
 }
 .story-section p strong { color: var(--green); }
 
 figure { min-width: 0; margin: 0; }
 figure a { display: block; background: var(--photo-bg); }
 figure img { display: block; width: 100%; height: auto; }
-.hero-photo,
-.photo-sequence {
-  width: min(100%, 960px);
-  margin-inline: auto;
-}
 .photo-sequence {
   display: grid;
   gap: clamp(12px, 1.8vw, 22px);
-  margin-block: clamp(24px, 4vw, 44px);
 }
 
 .story-footer {
-  width: min(1120px, calc(100% - 48px));
-  margin: clamp(48px, 8vw, 96px) auto 0;
+  margin-block-start: clamp(48px, 8vw, 96px);
   padding: 12px 0 32px;
   border-top: 1px solid var(--line);
   display: flex;
