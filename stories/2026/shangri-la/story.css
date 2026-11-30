@@ -103,22 +103,15 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
 figure { min-width: 0; margin: 0; }
 figure a { display: block; background: var(--photo-bg); }
 figure img { display: block; width: 100%; height: auto; }
-.hero-photo { margin: 0; }
+.hero-photo,
+.photo-sequence {
+  width: min(100%, 960px);
+  margin-inline: auto;
+}
 .photo-sequence {
   display: grid;
-  width: min(100%, 960px);
   gap: clamp(12px, 1.8vw, 22px);
-  margin: clamp(24px, 4vw, 44px) auto;
-}
-.photo-sequence > .is-portrait {
-  width: min(100%, 640px);
-  justify-self: center;
-}
-.photo-pair {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: clamp(8px, 1.4vw, 18px);
+  margin-block: clamp(24px, 4vw, 44px);
 }
 
 .story-footer {
