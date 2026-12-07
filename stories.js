@@ -2,6 +2,17 @@
 // 记录只收录实际发生的旅程、文字与照片，不把计划内容自动改写成经历。
 window.STORIES = [
   {
+    id: 'indonesia-story-2026',
+    title: '印度尼西亚：从活火山的晨曦，潜入赤道的深蓝',
+    dates: '2026',
+    path: 'stories/2026/indonesia/',
+    image: 'stories/2026/indonesia/photos/bromo/bromo055.webp',
+    summary: '从布罗莫山顶的晨雾，到塔布汉岛由浅入深的海水，再到佩妮达岛崖下的浪。',
+    meta: '印度尼西亚 · 200 张照片',
+    type: '摄影长文',
+    planPath: '2026/indonesia/'
+  },
+  {
     id: 'shangri-la-story-2026',
     title: '一个人的香格里拉',
     dates: '2026.09',
