@@ -54,7 +54,7 @@ Default workflow:
 2. Create or update `stories/YYYY/<slug>/` and keep the original trip plan intact.
 3. Preserve supplied facts, narrative order, photograph order, and intentional duplicate placements. Do not infer visits or experiences absent from the source.
 4. Optimize local photographs for web delivery without silently re-editing their visual character. Reuse one optimized asset for repeated placements.
-5. Prefer uncropped editorial layouts. Group photographs with the same orientation; when landscape and portrait images would create a large one-sided void, break the sequence into separate rows, keep landscape images wide, and center portrait images at a narrower width.
+5. Follow the Shangri-La story for body photographs. Use one full-width photograph per row on desktop and mobile, with the same display width for landscape and portrait photographs. Preserve the original aspect ratio and show the full frame.
 6. Add or update exactly one entry in `window.STORIES` in `stories.js`.
 7. Update the homepage no-JavaScript fallback and the `stories/` collection page.
 8. Link the record and its corresponding plan in both directions when a plan exists. Link the original external publication when migration provenance matters.

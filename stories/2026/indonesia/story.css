@@ -65,11 +65,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .story-section h3 { margin-block-start: clamp(36px, 5vw, 54px); font-size: clamp(1.3rem, 2.5vw, 1.9rem); }
 .story-section p { max-width: 720px; font-size: clamp(1rem, 1.5vw, 1.12rem); line-height: 1.9; }
 .story-section .photo-caption { margin-block-start: .5rem; color: var(--muted); font-size: .9rem; }
-.photo-sequence { display: grid; gap: var(--photo-gap); }
-.photo-row { display: grid; gap: var(--photo-gap); }
-.photo-row.portrait { width: min(100%, 540px); justify-self: center; }
-.photo-row.portrait-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.photo-sequence { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--photo-gap); }
 figure { min-width: 0; margin: 0; }
+figure a { display: block; }
 figure img { display: block; width: 100%; height: auto; background: #e9ece8; }
 .story-footer { margin-block-start: clamp(48px, 8vw, 84px); padding: 12px 0 28px; border-top: 1px solid var(--line); }
 .share-status {
@@ -88,5 +86,4 @@ figure img { display: block; width: 100%; height: auto; background: #e9ece8; }
 @media (max-width: 600px) {
   :root { font-size: 16px; }
   .story, .story-footer { width: calc(100% - 32px); }
-  .photo-row.portrait-pair { grid-template-columns: 1fr; width: min(100%, 540px); justify-self: center; }
 }

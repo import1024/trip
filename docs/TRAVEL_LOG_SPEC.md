@@ -194,7 +194,7 @@ Requirements:
 
 ### 5.4 Journey record / photo essay
 
-Reference: `stories/2026/guiyang/`.
+References: `stories/2026/guiyang/` for migration and `stories/2026/shangri-la/` for body photograph layout.
 
 Use for post-trip writing, photographs, observations, and memories. A record is separate from its corresponding plan and normally lives under `stories/YYYY/<slug>/`.
 
@@ -219,8 +219,7 @@ Migration and media rules:
 - Do not silently reorder photographs by filename, capture time, or aesthetic preference when the source already defines order.
 - Optimize for web delivery while retaining the original crop, tone, and visual character unless the user requests re-editing.
 - Use meaningful dimensions, lazy loading below the first meaningful image, and direct asset paths that work on GitHub Pages.
-- Prefer no-crop editorial composition. Same-orientation photographs may share a row. Mixed landscape/portrait sequences should normally break at the orientation change: landscape images remain wide; single portrait images are narrower and centered. Avoid one-sided empty areas and avoid `object-fit: cover` merely to force equal boxes.
-- Keep mobile and desktop layouts first-class; a dense desktop grid may become a simpler phone sequence.
+- Lay out body photographs in one column on desktop and mobile, as in the Shangri-La story and the local Markdown preview. Give each photograph its own row and the full available width of the photo column, regardless of orientation. Keep the original aspect ratio and show the entire frame.
 - Record the original source link and an archive/provenance note when migrating another publication.
 
 Publishing requirements:
@@ -410,7 +409,7 @@ When the destination is `stories/`:
 3. Build a deterministic placement map before renaming or optimizing assets. When an exported post contains attachment references, prefer those references over perceptual guessing.
 4. Draft or migrate the narrative without inventing completed-trip facts.
 5. Create/update `stories/YYYY/<slug>/`, `stories.js`, the record collection, homepage fallback, and plan cross-links.
-6. Optimize photographs, preserve repeated placements, and apply orientation-aware editorial grouping without cropping by default.
+6. Optimize photographs, preserve repeated placements, and display all body photographs in a single equal-width column at their original aspect ratios.
 7. Validate text order, photograph placement count, unique asset count, missing paths, lazy loading, direct URLs, mobile/desktop layout, and sharing.
 8. Commit to `main` unless the user requests a branch/PR.
 
