@@ -2,6 +2,16 @@
 // 记录只收录实际发生的旅程、文字与照片，不把计划内容自动改写成经历。
 window.STORIES = [
   {
+    id: 'changsha-story-2026',
+    title: '秋光乍泄',
+    dates: '2026.12',
+    path: 'stories/2026/changsha/',
+    image: 'stories/2026/changsha/photos/changsha033.webp',
+    summary: '带着理光 GR 4 HDF，赶在长沙降温前去看银杏。',
+    meta: '长沙 · 76 张照片',
+    type: '摄影日记'
+  },
+  {
     id: 'indonesia-story-2026',
     title: '印度尼西亚：从活火山的晨曦，潜入赤道的深蓝',
     dates: '2026',
