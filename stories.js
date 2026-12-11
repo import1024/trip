@@ -7,7 +7,7 @@ window.STORIES = [
     dates: '2026.12',
     path: 'stories/2026/changsha/',
     image: 'stories/2026/changsha/photos/changsha033.webp',
-    summary: '带着理光 GR 4 HDF，赶在长沙降温前去看银杏。',
+    summary: '带着理光 GR IV HDF，赶在长沙降温前去看银杏。',
     meta: '长沙 · 76 张照片',
     type: '摄影日记'
   },
