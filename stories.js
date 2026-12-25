@@ -46,7 +46,7 @@ window.STORIES = [
   },
   {
     id: 'hanoi-story-2026',
-    title: '红河以北',
+    title: '河内慢车',
     dates: '2026.04',
     path: 'stories/2026/hanoi/',
     image: 'stories/2026/hanoi/photos/hanoi-008.webp',
