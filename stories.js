@@ -43,5 +43,16 @@ window.STORIES = [
     meta: '贵阳 · 五日 · 138 个影像片段',
     type: '摄影长文',
     planPath: '2026/guiyang/'
+  },
+  {
+    id: 'hanoi-story-2026',
+    title: '红河以北',
+    dates: '2026.04',
+    path: 'stories/2026/hanoi/',
+    image: 'stories/2026/hanoi/photos/hanoi-008.webp',
+    summary: '五天在河内随意走走，从老城区的咖啡和河粉，到蓝调时刻的龙边桥。',
+    meta: '河内 · 136 张照片',
+    type: '摄影日记',
+    planPath: '2026/hanoi/'
   }
 ];
